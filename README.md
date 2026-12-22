@@ -1,6 +1,16 @@
 # SIT725 Applied Software Engineering (Deakin University)
 
-Weekly practical tasks for SIT725, building up from a static Express server to a MongoDB-backed MVC app with tests and real-time messaging.
+## At a glance
+
+| | |
+|---|---|
+| **What it is** | Nine weekly Node.js practicals from Deakin University SIT725 (Applied Software Engineering). |
+| **Why it matters** | They build up step by step from a static Express server to a MongoDB-backed app in MVC structure, with automated tests and real-time messaging. |
+| **How it works** | Each folder is a standalone Express app with its own `package.json`. |
+| **Run it** | `cd "5.3c" && npm install && npm start` |
+| **Limits** | Coursework exercises. Tasks that use MongoDB need a local database on `mongodb://localhost:27017`. |
+
+## Tasks
 
 | Folder | Task | Stack |
 |---|---|---|
